@@ -33,7 +33,6 @@ kis-tradingbot/
     docker/
     ci/
   scripts/
-  .github/workflows/
 ```
 
 ### Why this layout
@@ -172,14 +171,9 @@ We are using **OpenAPI JSON first** to maximize portability across clients, back
 
 ---
 
-## 6) CI templates included now
+## 6) CI
 
-Current workflow templates in `.github/workflows`:
-- `ci-lint.yml` — basic lint/format placeholders
-- `ci-test.yml` — backend and frontend test placeholders
-- `ci-contract.yml` — OpenAPI JSON validation check
-
-These are starter pipelines and will be expanded as tooling is finalized.
+This repository does not use GitHub Actions (the starter workflow templates were removed). Run lint, tests and the OpenAPI contract check locally; if automated CI is needed, add a Jenkins `ci-profiles` profile.
 
 ---
 
