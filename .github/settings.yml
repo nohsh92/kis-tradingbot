@@ -26,6 +26,7 @@ repository:
 branches:
   - name: main
     protection:
+      required_status_checks: null
       # Require pull request reviews
       required_pull_request_reviews:
         required_approving_review_count: 1
