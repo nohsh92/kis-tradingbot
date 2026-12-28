@@ -5,6 +5,8 @@ Thumbs.db
 # Node
 node_modules/
 dist/
+/apps/terminal-ui/dist-electron/
+/apps/terminal-ui/vite.config.js
 coverage/
 
 # Python
@@ -12,6 +14,7 @@ __pycache__/
 *.py[cod]
 .venv/
 .pytest_cache/
+*.egg-info/
 
 # Env
 .env

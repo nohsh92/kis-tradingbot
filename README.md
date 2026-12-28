@@ -193,5 +193,4 @@ This repository does not use GitHub Actions (the starter workflow templates were
 - Streaming is always snapshot then incremental.
 - Do not ship contract drift: every change should be reflected in OpenAPI/docs.
 - Prefer reliability and debuggability over early microservice fragmentation.
-- Before merging branch to master, ensure that tests exist in CI to check for any errors. If the tests do not exist, add them.
-
+- Before merging a pull request into `main`, run the [local checks](GITHUB_RULES.md#local-checks) and obtain explicit owner approval.

@@ -18,7 +18,7 @@ repository:
   allow_squash_merge: true
   allow_merge_commit: false
   allow_rebase_merge: true
-  delete_branch_on_merge: true
+  delete_branch_on_merge: false
   enable_automated_security_fixes: true
   enable_vulnerability_alerts: true
 
@@ -26,23 +26,13 @@ repository:
 branches:
   - name: main
     protection:
+      required_status_checks: null
       # Require pull request reviews
       required_pull_request_reviews:
         required_approving_review_count: 1
         dismiss_stale_reviews: true
         require_code_owner_reviews: false
         require_last_push_approval: false
-      
-      # Require status checks to pass
-      required_status_checks:
-        strict: true
-        checks:
-          - "lint-backend"
-          - "lint-ui" 
-          - "test-backend"
-          - "test-ui"
-          - "build-backend"
-          - "build-ui"
       
       # Additional protections
       enforce_admins: false
