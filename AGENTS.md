@@ -12,7 +12,7 @@
 ## Project & Commands
 
 - **Stack / working directory:** Electron/React/npm in `apps/terminal-ui/`, Python API in `apps/terminal-backend/`, and the OpenAPI contract in `packages/api-contract/openapi/`.
-- **Setup:** In the UI run `npm ci`; in the backend use a venv and `pip install -e '.[dev]'` per the [backend README](apps/terminal-backend/README.md).
+- **Setup:** In the UI run `npm ci`; for the backend use Python 3.11–3.13 in a venv and run `pip install -e '.[dev]'` per the [backend README](apps/terminal-backend/README.md). Backend tests require Python 3.11+ because the application imports `datetime.UTC`, even though the backend README also lists 3.10.
 - **Verify:** Run the [local checks](GITHUB_RULES.md#local-checks): UI lint, tests and build; backend `ruff check .` and `pytest`; and the root OpenAPI JSON check.
 
 ## Repo-Specific Rules
